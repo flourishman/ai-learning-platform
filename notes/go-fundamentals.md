@@ -1,0 +1,2 @@
+# Why do we validate in the handler instead of the service?
+- The reason for validating in the handler is that handler deals with http request and it is the only package that understand parse JSON, by converting it into Go structured data, validation happen to verify the client entering the expected data. 
